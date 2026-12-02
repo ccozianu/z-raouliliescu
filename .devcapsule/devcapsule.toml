@@ -1,0 +1,18 @@
+devcapsule-schema-version = 2
+
+[project]
+name = "website"
+slug = "website"
+creator = "mailto:ccozianu@gmail.com"
+mount = "/workspace/website"
+
+[capabilities]
+required = ["antigravity-agent", "codium", "node"]
+
+[host.network.mode.recommended]
+value = "host"
+justification = "ditto"
+
+[host.browser.host-open.recommended]
+value = true
+justification = "testing"

@@ -1,0 +1,45 @@
+"capabilities-digest" = "d9936744946fb7ab670361c8f4826314330e297056c79e00185e4410348d2f7f"
+"devcapsule-lock-format-version" = 1
+"platform" = "linux-amd64"
+"resolution-matrix-version" = "embedded-37"
+
+["base"]
+"build-mnemonic" = "v0.3.0-local-linux-x86_64"
+"contract" = "ubuntu-24.04@11"
+"recipe-source" = "devcapsule-src/devcapsule/images/base.py"
+"reference" = "docker.io/mycodespaceai/devcapsule-base@sha256:d7047ced8556cd35964fcc058a1101cf2b5b202f7a5daa2fdd434dcda5ed82c9"
+
+["capability-providers"]
+"antigravity-agent" = ["antigravity-cli"]
+"codium" = ["codium"]
+"node" = []
+
+["components"]
+"interactive-surface" = "codium"
+
+["components"."antigravity-cli"]
+"acquisition-authorization" = "antigravity-download"
+"delivery-policy" = "local-materialization"
+"distribution" = "user-acquired-not-redistributed"
+"license" = "Proprietary"
+"terms-url" = "https://antigravity.google/terms/"
+"version" = "1.5.20"
+
+["components"."antigravity-cli"."artifacts"]
+
+["components"."antigravity-cli"."artifacts"."linux-amd64"]
+"archive-member" = "antigravity"
+"sha256" = "7a29d559fed896471a846e067023eee84e4bed60654f1dd0c9e00f70671565eb"
+"upstream-sha512" = "18f3e9fde2aa605762b1b0950915fa6675ec19c2fbc207119ef20b1e8ff02ff6a85e5c7b90e3db44004127dc32bd0b5da717284624d339b7c559a143a30f2f4c"
+"url" = "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/linux-x64/cli_linux_x64.tar.gz"
+
+["components"."codium"]
+"delivery-policy" = "local-materialization"
+"license" = "MIT"
+"sha256" = "ca1895aa040bd91a09c709d79eac7862d8c1aa0237fdc25b503deeb8bcd87efd"
+"url" = "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-x64-1.143.17232.tar.gz"
+"version" = "1.143.17232"
+
+["materialization"]
+"recipe" = "vscode-local-materialization"
+"recipe-version" = "2"
